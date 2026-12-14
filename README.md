@@ -3,7 +3,7 @@
 2027/03/09–03/15 東京・越後湯澤・長岡・燕三條・新潟市（含 3/12 起新潟大團會合行程）7 天 6 夜互動行程表。
 
 ## 整合功能與開源元件
-- **29 站實景照片＋燈箱檢視器**：每站皆附 Wikimedia Commons CC 授權實景照（本地最佳化圖檔）。
+- **30 站實景照片＋燈箱檢視器**：每站皆附 Wikimedia Commons CC 授權實景照（本地最佳化圖檔）。
 - **Leaflet/Leaflet 免費日本多圖層地圖**：OpenStreetMap 街道圖、日本國土地理院淡色圖、越後色別標高地形圖、全國最新衛星航照圖（全程免 API Key），含 1974–78 昭和古航照時光疊圖滑桿、GPS 定位與離線 SVG 路線總覽圖切換。
 - **POI 分類篩選與自訂口袋景點**：支援新增自訂點與標準 `.gpx` 離線地圖匯出。
 - **酒之陣 2027 品飲板・旅費計算・`.ics` 匯出**：和らぎ水補水計數器、JPY⇄TWD 分攤與隱私去敏設計。
@@ -14,6 +14,7 @@
 - `d2-tokyo` — 上越新幹線 E7 系 (`File:E7 F1 nose tabata 20140118.jpg`, CC BY-SA 3.0)
 - `d2-yuzawa` — 越後湯澤 ぽんしゅ館 (`File:Ponshu-kan, Echigo-Yuzawa, Niigata, 越後湯沢駅のぽんしゅ館.jpg`, CC BY-SA 4.0)
 - `d2-nagaoka` — 長岡站雪景 (`File:長岡駅（上越新幹線・信越線）20250119-P1063334.jpg`, CC BY 4.0)
+- `d3-ponshukan-nagaoka` — ぽんしゅ館 長岡驛店 (`File:Nagaoka Station CoCoLo and Ponsyu-kan.jpg`, CC BY-SA 4.0)
 - `d3-settaya` — 長岡攝田屋釀造街 (`File:Settaya 03.jpg`, CC BY 2.0)
 - `d3-asahi` — 朝日酒造 久保田 (`File:ASAHI-SHUZO Honsya 2019,05.jpg`, CC BY-SA 4.0)
 - `d3-hotaruan` — あさひ山 蛍庵 布海苔蕎麥 (`File:Hegi soba, Kojima-ya, Niigata station.jpg`, CC BY-SA 2.0)

@@ -570,8 +570,8 @@
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-xl text-xs font-medium bg-[var(--card)] border border-[var(--primary)] text-[var(--foreground)] shadow-lg"></div>
 
   <script>
-    const PHOTO_META = {"d1-hnd": {"label": "羽田機場 T3", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d1-shibuya": {"label": "澀谷市區街景", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d2-tokyo": {"label": "上越新幹線 E7 系", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d2-yuzawa": {"label": "越後湯澤 ぽんしゅ館", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d2-nagaoka": {"label": "長岡站雪景", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d3-settaya": {"label": "長岡攝田屋釀造街", "credit": "Wikimedia Commons (CC BY 2.0)"}, "d3-asahi": {"label": "朝日酒造 久保田", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d3-hotaruan": {"label": "あさひ山 蛍庵 布海苔蕎麥", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d3-tojiro": {"label": "燕三條職人廚刀", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d3-koshu": {"label": "杭州飯店 背脂拉麵", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d4-kaji": {"label": "三條鍛冶道場", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d4-tsubame": {"label": "燕市產業史料館", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d4-gyokusendo": {"label": "日本傳統鍛造茶壺工藝", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d4-yahiko": {"label": "越後一宮 彌彥神社", "credit": "Wikimedia Commons (CC BY 3.0)"}, "d4-yonyon": {"label": "新潟集合・萬代橋夜景＆美酒佳肴", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d5-whatsniigata": {"label": "信濃川畔・萬代橋地標", "credit": "Wikimedia Commons (CC BY 2.0)"}, "d5-benkei": {"label": "新鮮握壽司＆刺身", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d5-sakenojin": {"label": "にいがた酒の陣", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d5-aoshima": {"label": "青島食堂 生薑醬油拉麵", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d6-bandaicurry": {"label": "萬代巴士中心 黃色咖哩飯", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d6-saito": {"label": "舊齋藤家別邸庭園", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-furumachilunch": {"label": "新潟名物 醬汁豬排丼（古町午餐選配）", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d6-artmuseum": {"label": "新潟市美術館（前川國男建築）", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-hoppo": {"label": "北方文化博物館", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-cocolo": {"label": "CoCoLo 新潟 伴手禮採買", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d7-ponshukan": {"label": "ぽんしゅ館 新潟驛店 唎酒番所", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d7-inakaya": {"label": "新潟名物 わっぱ飯", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d7-imayotsukasa": {"label": "新潟百年酒造藏元", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d7-kij": {"label": "新潟機場 (KIJ) 傍晚", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}};
-    const STOP_PHOTOS = {"d1-hnd": "./photos/d1-hnd.jpg", "d1-shibuya": "./photos/d1-shibuya.jpg", "d2-tokyo": "./photos/d2-tokyo.jpg", "d2-yuzawa": "./photos/d2-yuzawa.jpg", "d2-nagaoka": "./photos/d2-nagaoka.jpg", "d3-settaya": "./photos/d3-settaya.jpg", "d3-asahi": "./photos/d3-asahi.jpg", "d3-hotaruan": "./photos/d3-hotaruan.jpg", "d3-tojiro": "./photos/d3-tojiro.jpg", "d3-koshu": "./photos/d3-koshu.jpg", "d4-kaji": "./photos/d4-kaji.jpg", "d4-tsubame": "./photos/d4-tsubame.jpg", "d4-gyokusendo": "./photos/d4-gyokusendo.jpg", "d4-yahiko": "./photos/d4-yahiko.jpg", "d4-yonyon": "./photos/d4-yonyon.jpg", "d5-whatsniigata": "./photos/d5-whatsniigata.jpg", "d5-benkei": "./photos/d5-benkei.jpg", "d5-sakenojin": "./photos/d5-sakenojin.jpg", "d5-aoshima": "./photos/d5-aoshima.jpg", "d6-bandaicurry": "./photos/d6-bandaicurry.jpg", "d6-saito": "./photos/d6-saito.jpg", "d6-furumachilunch": "./photos/d6-furumachilunch.jpg", "d6-artmuseum": "./photos/d6-artmuseum.jpg", "d6-hoppo": "./photos/d6-hoppo.jpg", "d6-cocolo": "./photos/d6-cocolo.jpg", "d7-ponshukan": "./photos/d7-ponshukan.jpg", "d7-inakaya": "./photos/d7-inakaya.jpg", "d7-imayotsukasa": "./photos/d7-imayotsukasa.jpg", "d7-kij": "./photos/d7-kij.jpg"};
+    const PHOTO_META = {"d1-hnd": {"label": "羽田機場 T3", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d1-shibuya": {"label": "澀谷市區街景", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d2-tokyo": {"label": "上越新幹線 E7 系", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d2-yuzawa": {"label": "越後湯澤 ぽんしゅ館", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d2-nagaoka": {"label": "長岡站雪景", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d3-ponshukan-nagaoka": {"label": "ぽんしゅ館 長岡驛店（CoCoLo 長岡 2F）", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d3-settaya": {"label": "長岡攝田屋釀造街", "credit": "Wikimedia Commons (CC BY 2.0)"}, "d3-asahi": {"label": "朝日酒造 久保田", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d3-hotaruan": {"label": "あさひ山 蛍庵 布海苔蕎麥", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d3-tojiro": {"label": "燕三條職人廚刀", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d3-koshu": {"label": "杭州飯店 背脂拉麵", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d4-kaji": {"label": "三條鍛冶道場", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d4-tsubame": {"label": "燕市產業史料館", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d4-gyokusendo": {"label": "日本傳統鍛造茶壺工藝", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d4-yahiko": {"label": "越後一宮 彌彥神社", "credit": "Wikimedia Commons (CC BY 3.0)"}, "d4-yonyon": {"label": "新潟集合・萬代橋夜景＆美酒佳肴", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d5-whatsniigata": {"label": "信濃川畔・萬代橋地標", "credit": "Wikimedia Commons (CC BY 2.0)"}, "d5-benkei": {"label": "新鮮握壽司＆刺身", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d5-sakenojin": {"label": "にいがた酒の陣", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d5-aoshima": {"label": "青島食堂 生薑醬油拉麵", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}, "d6-bandaicurry": {"label": "萬代巴士中心 黃色咖哩飯", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d6-saito": {"label": "舊齋藤家別邸庭園", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-furumachilunch": {"label": "新潟名物 醬汁豬排丼（古町午餐選配）", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d6-artmuseum": {"label": "新潟市美術館（前川國男建築）", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-hoppo": {"label": "北方文化博物館", "credit": "Wikimedia Commons (CC BY-SA 3.0)"}, "d6-cocolo": {"label": "CoCoLo 新潟 伴手禮採買", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d7-ponshukan": {"label": "ぽんしゅ館 新潟驛店 唎酒番所", "credit": "Wikimedia Commons (CC BY-SA 4.0)"}, "d7-inakaya": {"label": "新潟名物 わっぱ飯", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d7-imayotsukasa": {"label": "新潟百年酒造藏元", "credit": "Wikimedia Commons (CC BY 4.0)"}, "d7-kij": {"label": "新潟機場 (KIJ) 傍晚", "credit": "Wikimedia Commons (CC BY-SA 2.0)"}};
+    const STOP_PHOTOS = {"d1-hnd": "./photos/d1-hnd.jpg", "d1-shibuya": "./photos/d1-shibuya.jpg", "d2-tokyo": "./photos/d2-tokyo.jpg", "d2-yuzawa": "./photos/d2-yuzawa.jpg", "d2-nagaoka": "./photos/d2-nagaoka.jpg", "d3-ponshukan-nagaoka": "./photos/d3-ponshukan-nagaoka.jpg", "d3-settaya": "./photos/d3-settaya.jpg", "d3-asahi": "./photos/d3-asahi.jpg", "d3-hotaruan": "./photos/d3-hotaruan.jpg", "d3-tojiro": "./photos/d3-tojiro.jpg", "d3-koshu": "./photos/d3-koshu.jpg", "d4-kaji": "./photos/d4-kaji.jpg", "d4-tsubame": "./photos/d4-tsubame.jpg", "d4-gyokusendo": "./photos/d4-gyokusendo.jpg", "d4-yahiko": "./photos/d4-yahiko.jpg", "d4-yonyon": "./photos/d4-yonyon.jpg", "d5-whatsniigata": "./photos/d5-whatsniigata.jpg", "d5-benkei": "./photos/d5-benkei.jpg", "d5-sakenojin": "./photos/d5-sakenojin.jpg", "d5-aoshima": "./photos/d5-aoshima.jpg", "d6-bandaicurry": "./photos/d6-bandaicurry.jpg", "d6-saito": "./photos/d6-saito.jpg", "d6-furumachilunch": "./photos/d6-furumachilunch.jpg", "d6-artmuseum": "./photos/d6-artmuseum.jpg", "d6-hoppo": "./photos/d6-hoppo.jpg", "d6-cocolo": "./photos/d6-cocolo.jpg", "d7-ponshukan": "./photos/d7-ponshukan.jpg", "d7-inakaya": "./photos/d7-inakaya.jpg", "d7-imayotsukasa": "./photos/d7-imayotsukasa.jpg", "d7-kij": "./photos/d7-kij.jpg"};
 
     let lbStopId = null;
     function openLightbox(id) {
@@ -738,9 +738,27 @@
     "hotel": "東橫 INN 燕三條站前",
     "stops": [
       {
-        "id": "d3-settaya",
+        "id": "d3-ponshukan-nagaoka",
         "cat": "sake",
         "order": 6,
+        "short": "選配:ぽんしゅ長岡",
+        "time": "選配｜09:00–19:30",
+        "mode": "長岡站 2F・選配",
+        "name": "【選配】ぽんしゅ館 長岡驛店 唎酒番所（臨時想去資訊卡）",
+        "jp": "ぽんしゅ館 長岡驛店（CoCoLo長岡 本館 2F）",
+        "lat": 37.4479,
+        "lon": 138.8539,
+        "mx": 430,
+        "my": 224,
+        "dir": "top",
+        "desc": "從長岡站前 Livemax 步行 2 分即達！3 店中最悠閒不太排隊，中越＆長岡系地酒陣容齊全。商店 09:00–19:30｜唎酒番所 09:30–19:15（最後入場 19:00）｜2026/7 起 ¥1,000 換 5 枚代幣＋租借豬口杯（附免費鹽牆）。退房出發前買酒或非駕駛者臨時小酌超順路！",
+        "alert": "⚠️ 選配站點：Day 2 晚抵長岡已打烊，若臨時想去可於 Day 3 早上 09:00 退房順逛或午後空檔；開車者嚴守 0.00% 零酒駕！",
+        "link": "https://www.ponshukan.com/nagaoka/"
+      },
+      {
+        "id": "d3-settaya",
+        "cat": "sake",
+        "order": 7,
         "short": "攝田屋",
         "time": "09:30 – 10:40",
         "mode": "自駕 10 分",
@@ -758,7 +776,7 @@
       {
         "id": "d3-asahi",
         "cat": "sake",
-        "order": 7,
+        "order": 8,
         "short": "朝日酒造",
         "time": "11:00 – 11:40",
         "mode": "自駕 20 分",
@@ -776,7 +794,7 @@
       {
         "id": "d3-hotaruan",
         "cat": "food",
-        "order": 8,
+        "order": 9,
         "short": "蛍庵午餐",
         "time": "11:45 – 13:00",
         "mode": "步行 1 分",
@@ -794,7 +812,7 @@
       {
         "id": "d3-tojiro",
         "cat": "craft",
-        "order": 9,
+        "order": 10,
         "short": "燕三條刀廠",
         "time": "14:30 – 17:15",
         "mode": "自駕 40 分",
@@ -812,7 +830,7 @@
       {
         "id": "d3-koshu",
         "cat": "food",
-        "order": 10,
+        "order": 11,
         "short": "杭州飯店",
         "time": "17:30 – 19:00",
         "mode": "自駕 10 分",
@@ -840,7 +858,7 @@
       {
         "id": "d4-kaji",
         "cat": "craft",
-        "order": 11,
+        "order": 12,
         "short": "三條鍛冶",
         "time": "09:00 – 10:30",
         "mode": "已寄預約信 (4位)",
@@ -858,7 +876,7 @@
       {
         "id": "d4-tsubame",
         "cat": "craft",
-        "order": 12,
+        "order": 13,
         "short": "燕市史料館",
         "time": "10:45 – 12:45",
         "mode": "自駕 10 分",
@@ -876,7 +894,7 @@
       {
         "id": "d4-gyokusendo",
         "cat": "craft",
-        "order": 13,
+        "order": 14,
         "short": "玉川堂",
         "time": "13:00 – 13:30",
         "mode": "已寄預約信 (4位)",
@@ -894,7 +912,7 @@
       {
         "id": "d4-yahiko",
         "cat": "culture",
-        "order": 14,
+        "order": 15,
         "short": "彌彥神社",
         "time": "13:45 – 16:15",
         "mode": "自駕 25 分",
@@ -912,7 +930,7 @@
       {
         "id": "d4-yonyon",
         "cat": "food",
-        "order": 15,
+        "order": 16,
         "short": "よんよん會合",
         "time": "18:30 還車 · 19:00 會合晚餐",
         "mode": "還車後步行 10 分",
@@ -940,7 +958,7 @@
       {
         "id": "d5-whatsniigata",
         "cat": "culture",
-        "order": 16,
+        "order": 17,
         "short": "What's地標",
         "time": "11:00 – 11:30",
         "mode": "步行 / 集合",
@@ -958,7 +976,7 @@
       {
         "id": "d5-benkei",
         "cat": "food",
-        "order": 17,
+        "order": 18,
         "short": "Pier Bandai",
         "time": "11:30 – 13:30",
         "mode": "步行 8 分",
@@ -976,7 +994,7 @@
       {
         "id": "d5-sakenojin",
         "cat": "sake",
-        "order": 18,
+        "order": 19,
         "short": "酒の陣・朱鷺",
         "time": "14:00 集合 · 14:30–17:30 酒之陣",
         "mode": "步行 5 分",
@@ -994,7 +1012,7 @@
       {
         "id": "d5-aoshima",
         "cat": "food",
-        "order": 19,
+        "order": 20,
         "short": "青島食堂",
         "time": "17:20 – 18:45",
         "mode": "步行 2 分",
@@ -1022,7 +1040,7 @@
       {
         "id": "d6-bandaicurry",
         "cat": "food",
-        "order": 20,
+        "order": 21,
         "short": "萬代黃色咖哩",
         "time": "09:15 – 10:15",
         "mode": "飯店步行 10 分",
@@ -1040,7 +1058,7 @@
       {
         "id": "d6-saito",
         "cat": "culture",
-        "order": 21,
+        "order": 22,
         "short": "白山・舊齋藤家",
         "time": "10:30 – 12:00",
         "mode": "BRT 10分＋步行",
@@ -1058,7 +1076,7 @@
       {
         "id": "d6-furumachilunch",
         "cat": "food",
-        "order": 22,
+        "order": 23,
         "short": "古町午餐3選",
         "time": "12:00 – 13:15",
         "mode": "步行 5 分（選配）",
@@ -1076,7 +1094,7 @@
       {
         "id": "d6-artmuseum",
         "cat": "culture",
-        "order": 23,
+        "order": 24,
         "short": "砂丘館・美術館",
         "time": "13:15 – 14:45",
         "mode": "步行 5–7 分",
@@ -1094,7 +1112,7 @@
       {
         "id": "d6-hoppo",
         "cat": "culture",
-        "order": 24,
+        "order": 25,
         "short": "北方文化館分館",
         "time": "14:45 – 15:30",
         "mode": "步行 5 分 / 備選",
@@ -1112,7 +1130,7 @@
       {
         "id": "d6-cocolo",
         "cat": "food",
-        "order": 25,
+        "order": 26,
         "short": "CoCoLo＆燒肉",
         "time": "15:45 採買 · 19:00 燒肉晚餐",
         "mode": "C2/BRT 返新潟站",
@@ -1133,32 +1151,32 @@
     "day": 7,
     "date": "2027/03/15 (一)",
     "segment": "niigata",
-    "title": "09:30 ぽんしゅ館新潟 → 田舎家午餐 → 14:00 今代司酒造 → IT229 返台",
+    "title": "選配:ぽんしゅ館新潟 → 田舎家午餐 → 14:00 今代司酒造 → IT229 返台",
     "transport": "計程車 6 分 ＋ 18 番線機場巴士",
     "hotel": "22:30 返抵台北桃園",
     "stops": [
       {
         "id": "d7-ponshukan",
         "cat": "sake",
-        "order": 26,
-        "short": "ぽんしゅ館新潟",
-        "time": "09:30 – 11:15",
-        "mode": "退房寄行李步行 5 分",
-        "name": "ぽんしゅ館 新潟驛店 唎酒番所（週一早最清幽收尾！）",
+        "order": 27,
+        "short": "選配:ぽんしゅ新潟",
+        "time": "選配｜09:30–20:30",
+        "mode": "新潟站直通・選配",
+        "name": "【選配】ぽんしゅ館 新潟驛店 唎酒番所（隨時補喝資訊卡）",
         "jp": "ぽんしゅ館 新潟驛店（CoCoLo新潟 メッツ館）",
         "lat": 37.9116,
         "lon": 139.0604,
         "mx": 524,
         "my": 88,
         "dir": "right",
-        "desc": "Juraku Stay 退房寄行李後走路 5 分鐘直達！週一早上人最少最清幽，¥1,000 換 5 枚代幣品飲新潟全 88 藏 111+ 款地酒與奧處「唎酒頭等艙」限定酒，順逛隔壁「ぽんしゅ館 Craftsmanship」補貨燕三條工藝酒器！",
-        "alert": "2026/7 新價 ¥1,000（5 枚代幣），營業 09:30–20:30（最後入場 20:15）；Day 5 晚或 Day 6 下午也能提前補喝！",
+        "desc": "Juraku Stay 步行 5 分即達（CoCoLo 新潟 メッツ館）！3 店規模最全：商店 09:00–21:00｜唎酒番所 09:30–20:30（最後入場 20:15）｜¥1,000 換 5 枚代幣，111+ 款投幣機＋奧處「唎酒頭等艙」限定酒，隔壁還有 Craftsmanship 酒器刀剪＆角打ち立飲酒吧＆酒菓子店！",
+        "alert": "💡 選配彈性三時段：Day 7 週一早上 09:30–11:15 人最少最清幽！也可在 Day 5 週六晚（20:15 前）或 Day 6 下午 15:45 逛 CoCoLo 時臨時補喝！",
         "link": "https://www.ponshukan.com/niigata/"
       },
       {
         "id": "d7-inakaya",
         "cat": "food",
-        "order": 27,
+        "order": 28,
         "short": "田舎家駅南",
         "time": "11:30 – 13:15",
         "mode": "退房寄行李後步行",
@@ -1176,7 +1194,7 @@
       {
         "id": "d7-imayotsukasa",
         "cat": "sake",
-        "order": 28,
+        "order": 29,
         "short": "今代司酒造",
         "time": "14:00 – 15:05",
         "mode": "已排 14:00 日語場",
@@ -1194,7 +1212,7 @@
       {
         "id": "d7-kij",
         "cat": "transit",
-        "order": 29,
+        "order": 30,
         "short": "新潟機場 KIJ",
         "time": "16:00/16:20 巴士 · 19:00 起飛",
         "mode": "18 番線巴士 / IT229",
@@ -2142,7 +2160,7 @@
         }
         lfShowa.bringToFront();
         if (lfMap.getZoom() < 11) {
-          const s = allStops().find(x => x.id === ui.selectedStopId) || allStops()[17];
+          const s = allStops().find(x => x.id === ui.selectedStopId) || (allStops().find(x => x.id === 'd5-sakenojin') || allStops()[0]);
           lfMap.flyTo([s.lat, s.lon], 13, { duration: 0.7 });
           showToast('已自動拉近至 1974–78 昭和空拍細節！');
         }
