@@ -31,7 +31,7 @@
 - `d5-aoshima` — 青島食堂 生薑醬油拉麵 (`File:Aoshima Syokudo Ramen.jpg`, CC BY-SA 2.0)
 - `d6-bandaicurry` — 萬代巴士中心 黃色咖哩飯 (`File:普通カレー（新潟県新潟市・万代そば）20260522-P1083631.jpg`, CC BY 4.0)
 - `d6-saito` — 舊齋藤家別邸庭園 (`File:Saito Family Summer Villa 20131102.JPG`, CC BY-SA 3.0)
-- `d6-furumachilunch` — 新潟名物 醬汁豬排丼 (`File:TareKatsudon Masachan.jpg`, CC BY-SA 4.0)
+- `d6-furumachilunch` — 古町「鮨・割烹 丸伊」越後壽司丼・地魚海鮮 (`File:Kaisendon.jpg`, CC BY-SA 4.0)
 - `d6-artmuseum` — 新潟市美術館（前川國男建築） (`File:Niigata City Art Museum.jpg`, CC BY-SA 3.0)
 - `d6-hoppo` — 北方文化博物館 (`File:Northern Culture Museum 002.jpg`, CC BY-SA 3.0)
 - `d6-cocolo` — CoCoLo 新潟 伴手禮採買 (`File:新潟駅Cocolo万代.jpg`, CC BY-SA 4.0)
