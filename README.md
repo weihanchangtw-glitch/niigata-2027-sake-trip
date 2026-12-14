@@ -3,7 +3,7 @@
 2027/03/09–03/15 東京・越後湯澤・長岡・燕三條・新潟市（含 3/12 起新潟大團會合行程）7 天 6 夜互動行程表。
 
 ## 整合功能與開源元件
-- **25 站實景照片＋燈箱檢視器**：每站皆附 Wikimedia Commons CC 授權實景照（本地最佳化圖檔）。
+- **27 站實景照片＋燈箱檢視器**：每站皆附 Wikimedia Commons CC 授權實景照（本地最佳化圖檔）。
 - **Leaflet/Leaflet 免費日本多圖層地圖**：OpenStreetMap 街道圖、日本國土地理院淡色圖、越後色別標高地形圖、全國最新衛星航照圖（全程免 API Key），含 1974–78 昭和古航照時光疊圖滑桿、GPS 定位與離線 SVG 路線總覽圖切換。
 - **POI 分類篩選與自訂口袋景點**：支援新增自訂點與標準 `.gpx` 離線地圖匯出。
 - **酒之陣 2027 品飲板・旅費計算・`.ics` 匯出**：和らぎ水補水計數器、JPY⇄TWD 分攤與隱私去敏設計。
@@ -28,7 +28,9 @@
 - `d5-benkei` — 新鮮握壽司＆刺身 (`File:Sushi Sashimi Platter - Suzuran (4004748280).jpg`, CC BY-SA 2.0)
 - `d5-sakenojin` — にいがた酒の陣 (`File:Niigata sake no jin 02.JPG`, CC BY-SA 3.0)
 - `d5-aoshima` — 青島食堂 生薑醬油拉麵 (`File:Aoshima Syokudo Ramen.jpg`, CC BY-SA 2.0)
+- `d6-bandaicurry` — 萬代巴士中心 黃色咖哩飯 (`File:普通カレー（新潟県新潟市・万代そば）20260522-P1083631.jpg`, CC BY 4.0)
 - `d6-saito` — 舊齋藤家別邸庭園 (`File:Saito Family Summer Villa 20131102.JPG`, CC BY-SA 3.0)
+- `d6-artmuseum` — 新潟市美術館（前川國男建築） (`File:Niigata City Art Museum.jpg`, CC BY-SA 3.0)
 - `d6-hoppo` — 北方文化博物館 (`File:Northern Culture Museum 002.jpg`, CC BY-SA 3.0)
 - `d6-cocolo` — CoCoLo 新潟 伴手禮採買 (`File:新潟駅Cocolo万代.jpg`, CC BY-SA 4.0)
 - `d7-inakaya` — 新潟名物 わっぱ飯 (`File:田季野の輪箱飯20190811-P1040251.jpg`, CC BY 4.0)
