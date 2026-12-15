@@ -1375,6 +1375,16 @@
       expenses: DEFAULT_EXPENSES
     }, loadStore());
 
+    // One-time migration so confirmed booking updates propagate cleanly to returning devices
+    const DATA_VERSION = 2;
+    if ((store._dataVersion || 1) < DATA_VERSION) {
+      if (store.bookingStatus && store.bookingStatus['bk-gyoku'] === 'pending_reply') {
+        delete store.bookingStatus['bk-gyoku'];
+      }
+      store._dataVersion = DATA_VERSION;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch {}
+    }
+
     const POI_CATS = [
       { k: 'all', l: '全部類型' },
       { k: 'sake', l: '🍶 酒造・酒之陣' },
